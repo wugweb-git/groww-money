@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 203 68% 34%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 20% 16%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 20% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 203 43% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 203 68% 34% / 0.25;
+    --input: 210 20% 90%;
+    --ring: 203 68% 34%;
+    --radius: 0.5rem;
+  }
+
+  body {
+    @apply font-inter bg-soft-white text-[#1A1A1A] antialiased;
+    overflow-x: hidden;
+  }
+
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis.lenis-scrolling iframe {
+    pointer-events: none;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-[120px];
+  }
+
+  .content-container {
+    @apply max-w-[1280px] mx-auto px-5 md:px-8 lg:px-16;
+  }
+}
+
+@layer utilities {
+  .text-muted-light {
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .text-muted-dark {
+    color: rgba(255, 255, 255, 0.4);
+  }
+}
